@@ -1,0 +1,27 @@
+1. Introduction to restful API's
+Restful API is a backend service that allows application communicates with each other over the internet
+using HTTP protocols. It is based on representational state transfer (REST) architecture, which uses standard HTTP methods such as GET, POST, PUT, DELETE to perform operations on resources.
+returns data usually in JSON
+
+Why Rest is important
+Because it's; Simple, Fast and widely used
+
+Basic REST Methods
+GET - Retrieve data from server
+POST - Send data to server to create a new resource
+PUT - Update existing resource on server
+DELETE - Remove resource from server
+PATCH - Partially update existing resource on server
+
+2. Setting up a RESTful API with Node.js and Express
+To set up a RESTful API using Node.js and Express, follow these steps:
+Step 1: Install Node.js and npm install bcryptjs jsonwebtoken express nodemon mongoose ejs dotenv
+
+
+Step 2: dotenv variables set up
+
+Step 3: Create project structure
+
+Step 4: Create server.js file and set up Express server
+
+Step 5: Let start with user and student model scripting

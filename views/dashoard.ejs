@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- simple terms u need to get familiar with in ejs -->
+
+    <!-- <% ... %> - Run javascript (logic), no output is expected
+    <%= ... %> - Output the value into the template (HTML escaped)
+    <%- ... %> - Output the unescaped value into the template   
+    <%#.... %> in ejs -->
+
+
+    <h1>Welcome <%= name %></h1>
+
+    <% if (age >= 18) { %>
+        <p>You are eligible to vote.</p>
+    <% } else { %>
+        <p>You are not eligible to vote.</p>
+    <% } %>
+    
+</body>
+</html>
